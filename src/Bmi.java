@@ -11,7 +11,7 @@ public class Bmi {
         System.out.println("Bmi="+bmi);
         if (bmi < 18.5) {
             System.out.println("体型偏瘦");
-        }else if (bmi >= 18.5 && bmi < 25) {
+        }else if (bmi >= 18.5 && bmi < 24) {
             System.out.println("正常");
         }else {
             System.out.println("偏胖");
